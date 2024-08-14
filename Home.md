@@ -34,6 +34,14 @@ Dit is hoe het er nu uit ziet! Alleen een header en footer
 
 <img width="311" alt="Screenshot 2024-08-14 at 21 28 45" src="https://github.com/user-attachments/assets/cfa1903a-732d-4db6-8015-6050fdb07e5e">
 
+### Slices
+
+```js
+<SliceZone slices={data.page.data.slices} {components} />
+```
+Slicezone matcht de data van prismic met de componenten die we hebben in ons project.
+
+
 
 ## Testen
 
