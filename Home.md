@@ -1,5 +1,8 @@
 # Het begin ....
 
+##### 14 augustus
+
+
 Ik ben met dit project begonnen omdat ik graag alvast het een en ander van sveltekit wilde leren. Ik was begonnen met een crash course van net ninja, maar daar kwamen dingen in voor die al wat verouderd zijn. Toen kwam ik [deze video](https://youtu.be/v5Ncz5AcXjI?si=TGp6XuHl2TNcJcql) tegen van Prismic zelf tegen, waar ze Sveltekit, Prismic en GSAP gebruiken om een website te maken, de zelfde dingen als die we in semester 3 ook gaan gebruiken -- ideaal dus!
 
 Vol goede moed begonnen aan dit avontuur, maar kwam er al snel achter dat het misschien toch wel weer wat moeilijker was dan verwacht. 
