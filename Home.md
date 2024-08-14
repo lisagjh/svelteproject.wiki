@@ -19,6 +19,25 @@ Wel houd ik een file bij met allemaal notities over dit project en Sveltekit in 
 
 Ik ben eigenlijk begonnen zonder echt een ontwerp in mn hoofd te hebben, maar met het idee om het ontwerp van de guy in de video gewoon te volgen zoals hij het voor doet. Gaandeweg heb ik een aantal dingen veranderd en mijn eigen assets er in gezet ipv zijne, en er toch een beetje mn eigen ding van gemaakt.
 
+## Bouwen
+
+<img width="311" alt="Screenshot 2024-08-14 at 21 28 45" src="https://github.com/user-attachments/assets/cfa1903a-732d-4db6-8015-6050fdb07e5e">
+
+
+## Testen
+
+Accessibility en Performance zijn 100%
+
+Bij SEO en best practices kan ik nog het een ander fixen, maar weet nu niet hoe.
+
+Het gaat om third party cookies, issues van svelte in de console, links are not crawlable & robots.txt is not valid.
+
+
+
+<img width="733" alt="Screenshot 2024-08-14 at 21 37 42" src="https://github.com/user-attachments/assets/e0f635bd-6610-4cb4-87b7-289a6503a22e">
+
+
+
 #### Bronnen
 
 1. [prismic's tutorial](https://youtu.be/v5Ncz5AcXjI?si=TGp6XuHl2TNcJcql)
