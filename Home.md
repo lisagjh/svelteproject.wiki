@@ -24,6 +24,14 @@ Ik ben eigenlijk begonnen zonder echt een ontwerp in mn hoofd te hebben, maar me
 
 ## Bouwen
 
+### folders structuur 
+
+De folders lijken vet rommelig, maar ik doe wat die guy ook doet dus zal wel goed zijn. Ik vind dit erg onoverzichtelijk nog, maar moet misschien ook gewoon nog wennen er aan.
+
+<img width="311" alt="Screenshot 2024-08-14 at 21 28 45" src="https://github.com/user-attachments/assets/df1c0ec4-8a1e-4935-958f-79ab59ebf95c">
+
+Dit is hoe het er nu uit ziet! Alleen een header en footer
+
 <img width="311" alt="Screenshot 2024-08-14 at 21 28 45" src="https://github.com/user-attachments/assets/cfa1903a-732d-4db6-8015-6050fdb07e5e">
 
 
