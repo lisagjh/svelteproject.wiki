@@ -55,6 +55,10 @@ Het gaat om third party cookies, issues van svelte in de console, links are not 
 
 <img width="733" alt="Screenshot 2024-08-14 at 21 37 42" src="https://github.com/user-attachments/assets/e0f635bd-6610-4cb4-87b7-289a6503a22e">
 
+## Bouwen
+#### 15 augustus
+
+Ik ben verder gegaan met de course, ben nu bij [dit stuk](https://youtu.be/v5Ncz5AcXjI?t=5879), maar loop een beetje vast met de slices en de slicemachine en weet ik veel wat. De simulator krijg ik niet werkend, dus wil de hero header ding gewoon als component maken zoals ik de nav en de footer heb gemaakt. 
 
 
 #### Bronnen
