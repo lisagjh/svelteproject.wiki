@@ -28,7 +28,8 @@ Ik ben eigenlijk begonnen zonder echt een ontwerp in mn hoofd te hebben, maar me
 
 De folders lijken vet rommelig, maar ik doe wat die guy ook doet dus zal wel goed zijn. Ik vind dit erg onoverzichtelijk nog, maar moet misschien ook gewoon nog wennen er aan.
 
-<img width="311" alt="Screenshot 2024-08-14 at 21 28 45" src="https://github.com/user-attachments/assets/df1c0ec4-8a1e-4935-958f-79ab59ebf95c">
+
+### Progress 
 
 Dit is hoe het er nu uit ziet! Alleen een header en footer
 
