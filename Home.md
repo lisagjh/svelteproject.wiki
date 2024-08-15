@@ -62,6 +62,9 @@ Het gaat om third party cookies, issues van svelte in de console, links are not 
 Ik ben verder gegaan met de course, ben nu bij [dit stuk](https://youtu.be/v5Ncz5AcXjI?t=5879), maar loop een beetje vast met de slices en de slicemachine en weet ik veel wat. De simulator krijg ik niet werkend, dus wil de hero header ding gewoon als component maken zoals ik de nav en de footer heb gemaakt. 
 
 
+***
+
+
 #### Bronnen
 
 1. [prismic's tutorial](https://youtu.be/v5Ncz5AcXjI?si=TGp6XuHl2TNcJcql)
